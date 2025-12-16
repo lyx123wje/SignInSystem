@@ -1,0 +1,501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\checkinform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\checkinform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\signinsystem.ui\\checkinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\checkinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\checkinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\checkinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\activitymanageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitymanageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\signinsystem.ui\\activitymanageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitymanageform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\activitymanageform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitymanageform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\activitymanageform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitymanageform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\signinsystem.ui\\activitybrowseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitybrowseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\signinsystem.ui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\signupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\activitybrowseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitybrowseform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\signinsystem.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\signinsystem.ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\activitybrowseform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\activitybrowseform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\signinsystem.ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.service\\signinsystem.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|solutionrelative:signinsystem.service\\signinsystem.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\signinsystem.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08222536-CF06-4220-B1B4-437C0E0CBF21}|SignInSystem.UI\\SignInSystem.UI.csproj|solutionrelative:signinsystem.ui\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.service\\checkinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|solutionrelative:signinsystem.service\\checkinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.service\\signupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|solutionrelative:signinsystem.service\\signupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\signinsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\signinsystemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.service\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85EFEA5B-18A4-4719-8334-9F0419BFF86F}|SignInSystem.Service\\SignInSystem.Service.csproj|solutionrelative:signinsystem.service\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\signinsystem.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\signinsystem.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\migrations\\20251118041430_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\migrations\\20251118041430_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\dbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\dbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\checkinrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\checkinrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\usersignupinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\usersignupinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|d:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\csharp\\signinsystem\\signinsystem\\signinsystem.data\\activitystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B82112A-0F2E-4F92-AA46-3D68EEC6F0F7}|SignInSystem.Data\\SignInSystem.Data.csproj|solutionrelative:signinsystem.data\\activitystatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CheckInForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\CheckInForm.Designer.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\CheckInForm.Designer.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\CheckInForm.Designer.cs",
+              "RelativeToolTip": "SignInSystem.UI\\CheckInForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:16:42.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckInForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\CheckInForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\CheckInForm.cs",
+              "ToolTip": "C:\\Users\\26786\\source\\repos\\SignInSystem\\SignInSystem.UI\\CheckInForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:09:27.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckInForm.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\CheckInForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\CheckInForm.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\CheckInForm.cs",
+              "RelativeToolTip": "SignInSystem.UI\\CheckInForm.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAmwFkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:13:45.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ActivityManageForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityManageForm.cs",
+              "ToolTip": "C:\\Users\\26786\\source\\repos\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:38:11.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ActivityManageForm.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityManageForm.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.cs",
+              "RelativeToolTip": "SignInSystem.UI\\ActivityManageForm.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAYwG0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:47:24.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ActivityManageForm.resx",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.resx",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityManageForm.resx",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.resx",
+              "RelativeToolTip": "SignInSystem.UI\\ActivityManageForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-25T06:43:27.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActivityManageForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.Designer.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityManageForm.Designer.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityManageForm.Designer.cs",
+              "RelativeToolTip": "SignInSystem.UI\\ActivityManageForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:43:25.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ActivityBrowseForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityBrowseForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityBrowseForm.cs",
+              "ToolTip": "C:\\Users\\26786\\source\\repos\\SignInSystem\\SignInSystem.UI\\ActivityBrowseForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:56:17.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SignUpForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\SignUpForm.cs",
+              "ToolTip": "C:\\Users\\26786\\source\\repos\\SignInSystem\\SignInSystem.UI\\SignUpForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:16:33.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SignUpForm.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\SignUpForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\SignUpForm.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\SignUpForm.cs",
+              "RelativeToolTip": "SignInSystem.UI\\SignUpForm.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAABIwG4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:23:05.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\Program.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\Program.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\Program.cs",
+              "RelativeToolTip": "SignInSystem.UI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:40:02.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ActivityBrowseForm.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityBrowseForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityBrowseForm.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityBrowseForm.cs",
+              "RelativeToolTip": "SignInSystem.UI\\ActivityBrowseForm.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAmwDMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:10:19.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignInSystem.UI.csproj",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\SignInSystem.UI.csproj",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\SignInSystem.UI.csproj",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\SignInSystem.UI.csproj",
+              "RelativeToolTip": "SignInSystem.UI\\SignInSystem.UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T04:03:23.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ActivityBrowseForm.Designer.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityBrowseForm.Designer.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\ActivityBrowseForm.Designer.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\ActivityBrowseForm.Designer.cs",
+              "RelativeToolTip": "SignInSystem.UI\\ActivityBrowseForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T04:03:35.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignInSystem.Service.csproj",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\SignInSystem.Service.csproj",
+              "RelativeDocumentMoniker": "SignInSystem.Service\\SignInSystem.Service.csproj",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\SignInSystem.Service.csproj",
+              "RelativeToolTip": "SignInSystem.Service\\SignInSystem.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T02:09:37.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\Form1.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\Form1.cs",
+              "ToolTip": "C:\\Users\\26786\\source\\repos\\SignInSystem\\SignInSystem.UI\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:24:40.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginForm.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\26786\\source\\repos\\SignInSystem\\SignInSystem.UI\\LoginForm.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:27:31.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SignInSystem.UI\\LoginForm.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.UI\\LoginForm.cs",
+              "RelativeToolTip": "SignInSystem.UI\\LoginForm.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwB4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:31:39.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAACcVAAAAAAAAAAAMwCkVAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-25T03:02:19.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CheckInService.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\CheckInService.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Service\\CheckInService.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\CheckInService.cs",
+              "RelativeToolTip": "SignInSystem.Service\\CheckInService.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAABIwE8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:20:18.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SignUpService.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\SignUpService.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Service\\SignUpService.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\SignUpService.cs",
+              "RelativeToolTip": "SignInSystem.Service\\SignUpService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:17:39.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SignInSystemDbContext.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\SignInSystemDbContext.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\SignInSystemDbContext.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\SignInSystemDbContext.cs",
+              "RelativeToolTip": "SignInSystem.Data\\SignInSystemDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:59:00.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ActivityService.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\ActivityService.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Service\\ActivityService.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Service\\ActivityService.cs",
+              "RelativeToolTip": "SignInSystem.Service\\ActivityService.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAABIwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:10:31.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\BaseRepository.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\BaseRepository.cs",
+              "RelativeToolTip": "SignInSystem.Data\\BaseRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:03:41.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SignInSystem.Data.csproj",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\SignInSystem.Data.csproj",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\SignInSystem.Data.csproj",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\SignInSystem.Data.csproj",
+              "RelativeToolTip": "SignInSystem.Data\\SignInSystem.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T03:16:47.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20251118041430_InitialCreate.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\Migrations\\20251118041430_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\Migrations\\20251118041430_InitialCreate.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\Migrations\\20251118041430_InitialCreate.cs",
+              "RelativeToolTip": "SignInSystem.Data\\Migrations\\20251118041430_InitialCreate.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T04:14:31.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DbContextFactory.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\DbContextFactory.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\DbContextFactory.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\DbContextFactory.cs",
+              "RelativeToolTip": "SignInSystem.Data\\DbContextFactory.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T04:14:04.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CheckInRecord.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\CheckInRecord.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\CheckInRecord.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\CheckInRecord.cs",
+              "RelativeToolTip": "SignInSystem.Data\\CheckInRecord.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAmwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:18:12.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UserSignUpInfo.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\UserSignUpInfo.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\UserSignUpInfo.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\UserSignUpInfo.cs",
+              "RelativeToolTip": "SignInSystem.Data\\UserSignUpInfo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:17:04.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\Activity.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\Activity.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\Activity.cs",
+              "RelativeToolTip": "SignInSystem.Data\\Activity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:14:34.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ActivityStatus.cs",
+              "DocumentMoniker": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\ActivityStatus.cs",
+              "RelativeDocumentMoniker": "SignInSystem.Data\\ActivityStatus.cs",
+              "ToolTip": "D:\\\u6700\u68D2\u5927\u4E09\u4E0A\u5B66\u671F\u8BFE\u7A0B\u6587\u4EF6\u5939\u54C8\u54C8\\Csharp\\SignInSystem\\SignInSystem\\SignInSystem.Data\\ActivityStatus.cs",
+              "RelativeToolTip": "SignInSystem.Data\\ActivityStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAABIwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:55:13.685Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
